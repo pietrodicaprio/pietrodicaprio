@@ -15,7 +15,7 @@
        nobody. Delete this comment if you would rather not be counted; the card is
        identical without it, and I will only be a little sad about it :( -->
   <title id="titleId">pietrodicaprio&#39;s languages</title>
-  <desc id="descId">SQL: 30.3%, C#: 23.7%, JSON: 17.7%, Markdown: 7.3%, Go: 5.1%, Lua: 4.0%, Other: 11.7%. calculated analyzing all 511 pull requests</desc>
+  <desc id="descId">SQL: 28.9%, C#: 27.3%, JSON: 16.9%, Markdown: 7.0%, Go: 4.9%, Lua: 3.8%, Other: 11.2%. calculated analyzing all 524 pull requests</desc>
   <style>
     :root {
       --bg: #ffffff;
@@ -68,39 +68,39 @@
       <g class="entry" style="animation-delay: 120ms" transform="translate(0.0, 0)">
         <circle cx="4" cy="7.5" r="4" fill="var(--lang-0)"/>
         <text class="name" x="16" y="11">SQL</text>
-        <text class="share" x="199.5" y="11" text-anchor="end">30.3%</text>
+        <text class="share" x="199.5" y="11" text-anchor="end">28.9%</text>
       </g>
       <g class="entry" style="animation-delay: 190ms" transform="translate(211.5, 0)">
         <circle cx="4" cy="7.5" r="4" fill="var(--lang-1)"/>
         <text class="name" x="16" y="11">C#</text>
-        <text class="share" x="199.5" y="11" text-anchor="end">23.7%</text>
+        <text class="share" x="199.5" y="11" text-anchor="end">27.3%</text>
       </g>
       <g class="entry" style="animation-delay: 260ms" transform="translate(0.0, 21)">
         <circle cx="4" cy="7.5" r="4" fill="var(--lang-2)"/>
         <text class="name" x="16" y="11">JSON</text>
-        <text class="share" x="199.5" y="11" text-anchor="end">17.7%</text>
+        <text class="share" x="199.5" y="11" text-anchor="end">16.9%</text>
       </g>
       <g class="entry" style="animation-delay: 330ms" transform="translate(211.5, 21)">
         <circle cx="4" cy="7.5" r="4" fill="var(--lang-3)"/>
         <text class="name" x="16" y="11">Markdown</text>
-        <text class="share" x="199.5" y="11" text-anchor="end">7.3%</text>
+        <text class="share" x="199.5" y="11" text-anchor="end">7.0%</text>
       </g>
       <g class="entry" style="animation-delay: 400ms" transform="translate(0.0, 42)">
         <circle cx="4" cy="7.5" r="4" fill="var(--lang-4)"/>
         <text class="name" x="16" y="11">Go</text>
-        <text class="share" x="199.5" y="11" text-anchor="end">5.1%</text>
+        <text class="share" x="199.5" y="11" text-anchor="end">4.9%</text>
       </g>
       <g class="entry" style="animation-delay: 470ms" transform="translate(211.5, 42)">
         <circle cx="4" cy="7.5" r="4" fill="var(--lang-5)"/>
         <text class="name" x="16" y="11">Lua</text>
-        <text class="share" x="199.5" y="11" text-anchor="end">4.0%</text>
+        <text class="share" x="199.5" y="11" text-anchor="end">3.8%</text>
       </g>
       <g class="entry" style="animation-delay: 540ms" transform="translate(0.0, 63)">
         <circle cx="4" cy="7.5" r="4" fill="var(--lang-6)"/>
         <text class="name" x="16" y="11">Other</text>
-        <text class="share" x="199.5" y="11" text-anchor="end">11.7%</text>
+        <text class="share" x="199.5" y="11" text-anchor="end">11.2%</text>
       </g>
     </g>
-    <text class="note" x="0" y="100">calculated analyzing all 511 pull requests</text>
+    <text class="note" x="0" y="100">calculated analyzing all 524 pull requests</text>
   </g>
 </svg>
