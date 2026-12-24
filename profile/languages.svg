@@ -15,7 +15,7 @@
        nobody. Delete this comment if you would rather not be counted; the card is
        identical without it, and I will only be a little sad about it :( -->
   <title id="titleId">pietrodicaprio&#39;s languages</title>
-  <desc id="descId">C#: 29.0%, SQL: 28.1%, JSON: 16.7%, Markdown: 6.8%, Go: 4.7%, Lua: 3.7%, Other: 10.9%. calculated analyzing all 532 pull requests</desc>
+  <desc id="descId">C#: 29.0%, SQL: 28.1%, JSON: 16.7%, Markdown: 6.8%, Go: 4.7%, Lua: 3.7%, Other: 10.9%. calculated analyzing all 531 pull requests</desc>
   <style>
     :root {
       --bg: #ffffff;
@@ -101,6 +101,6 @@
         <text class="share" x="199.5" y="11" text-anchor="end">10.9%</text>
       </g>
     </g>
-    <text class="note" x="0" y="100">calculated analyzing all 532 pull requests</text>
+    <text class="note" x="0" y="100">calculated analyzing all 531 pull requests</text>
   </g>
 </svg>
